@@ -1,0 +1,34 @@
+{
+  "as_of_snapshot": "2026-12-04",
+  "figures": [
+    {
+      "as_of": "4 December 2026",
+      "text": "1,501 invitations sent in all"
+    },
+    {
+      "as_of": "4 December 2026",
+      "text": "188 nations"
+    },
+    {
+      "as_of": "4 December 2026",
+      "text": "229 universities in 155 countries"
+    },
+    {
+      "as_of": "3 December 2026",
+      "text": "421 of the world's largest companies"
+    },
+    {
+      "as_of": "3 December 2026",
+      "text": "54 faith and belief bodies"
+    },
+    {
+      "as_of": "3 December 2026",
+      "text": "84 food and hunger organisations"
+    },
+    {
+      "as_of": "4 December 2026",
+      "text": "272 media organisations invited, 247 delivered, 2 still being delivered"
+    }
+  ],
+  "source": "https://theperthagreement.com/llms.txt"
+}
