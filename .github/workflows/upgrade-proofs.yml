@@ -28,7 +28,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install OpenTimestamps client
-        run: pip install opentimestamps-client
+        run: pip install -r requirements.txt
       - name: Materialise a binary proof if a base64 sidecar is present
         run: python3 tools/materialise_ots.py archive
       - name: Upgrade proofs
