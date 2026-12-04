@@ -1,0 +1,44 @@
+# Upgrade pending OpenTimestamps proofs once Bitcoin has confirmed them.
+# Lives on main so the schedule can run. Writes only to public-record-ots.
+name: Upgrade OpenTimestamps proofs
+
+on:
+  schedule:
+    # Monday 18:10 AWST (10:10 UTC) and Tuesday 08:10 AWST (00:10 UTC)
+    - cron: "10 10 * * 1"
+    - cron: "10 0 * * 2"
+  workflow_dispatch:
+
+concurrency:
+  group: tpa-public-record-upgrade
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  upgrade:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: public-record-ots
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install OpenTimestamps client
+        run: pip install opentimestamps-client
+      - name: Upgrade proofs
+        run: python3 tools/upgrade.py archive
+      - name: Commit upgraded proofs
+        run: |
+          git config user.name "TPA public record"
+          git config user.email "contact@theperthagreement.com"
+          git add archive
+          if git diff --staged --quiet; then
+            echo "No upgraded proofs to commit"
+          else
+            git commit -m "Upgrade OpenTimestamps proofs $(date -u +%Y-%m-%d)"
+            git push origin HEAD:public-record-ots
+          fi

@@ -1,0 +1,58 @@
+# Weekly public-record timestamp for The Perth Agreement.
+# This workflow file lives on the default branch (main) so the Monday
+# schedule can run. It checks out and writes only to public-record-ots.
+# It does not change the website files on main, and it does not connect Vercel.
+name: Weekly public-record timestamp
+
+on:
+  schedule:
+    # Monday 00:10 Australia/Perth (Sunday 16:10 UTC)
+    - cron: "10 16 * * 0"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Collect and scan only. Do not stamp, and do not commit."
+        type: boolean
+        default: true
+
+concurrency:
+  group: tpa-public-record-stamp
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  stamp:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: public-record-ots
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install OpenTimestamps client
+        run: pip install opentimestamps-client
+      - name: Dry run — collect and scan only
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+        run: |
+          python3 tools/snapshot.py collect --label weekly --archive /tmp/dry-archive
+          python3 tools/snapshot.py scan --out /tmp/dry-archive/$(date +%Y-%m-%d)
+          echo "Dry run finished. No stamp, no commit."
+      - name: Collect, scan and stamp
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.dry_run == false }}
+        run: python3 tools/snapshot.py all --label weekly --archive archive
+      - name: Commit the snapshot if it is new
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.dry_run == false }}
+        run: |
+          git config user.name "TPA public record"
+          git config user.email "contact@theperthagreement.com"
+          git add archive
+          if git diff --staged --quiet; then
+            echo "No new snapshot to commit"
+          else
+            git commit -m "Public record snapshot $(date -u +%Y-%m-%d)"
+            git push origin HEAD:public-record-ots
+          fi
