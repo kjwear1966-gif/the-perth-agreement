@@ -1,0 +1,5 @@
+{
+  "entries": [],
+  "note": "This log is append-only. An original snapshot is never edited. A correction is a new entry, and later snapshots include the whole log.",
+  "schema": "tpa-corrections/1"
+}
