@@ -1,0 +1,551 @@
+{
+  "algorithm": {
+    "leaf": "SHA-256(0x00 || item_sha256)",
+    "name": "tpa-merkle/1",
+    "odd_level": "duplicate last node",
+    "order": "item id, ASCII sort",
+    "parent": "SHA-256(0x01 || left || right)"
+  },
+  "generated_at": "2026-12-07 06:45:19 AWST",
+  "item_count": 17,
+  "items": [
+    {
+      "bytes": 201,
+      "file": "items/corrections/log.json",
+      "id": "corrections-log",
+      "kind": "corrections",
+      "merkle_path": [
+        {
+          "hash": "a8994dd87745666211786c61af6dbe267b68576e4db1bb7af9536adf55d95e12",
+          "side": "L"
+        },
+        {
+          "hash": "ac82ba10d2cb85a45853fffbf278682766f1d311b5fe61111490ac7386c92685",
+          "side": "L"
+        },
+        {
+          "hash": "7ada99bc47efb98b1c2eab7a18e4b6c4f69160ac2741fd5daba36574aac27c2c",
+          "side": "L"
+        },
+        {
+          "hash": "2afdfd2bb4aef7c0aaa54d9986d24c337aab56f2e0b914cac109fdb8ae951b6a",
+          "side": "L"
+        },
+        {
+          "hash": "bd204963f401fa0286989fc23067eaef7cebab014738cad47d3db773097d99a0",
+          "side": "L"
+        }
+      ],
+      "sha256": "e0322212b91c053e3b8ea53547c7803701d899004caaf432dddccb5fc3f4201f",
+      "source_url": "archive corrections log",
+      "title": "Corrections log (append-only)"
+    },
+    {
+      "bytes": 1181,
+      "file": "items/counts/invitations.json",
+      "id": "counts-invitations",
+      "kind": "counts",
+      "merkle_path": [
+        {
+          "hash": "4dcee16d2acf3628c7e7e934aaf9293ef8fe92c054cb2f45203c389fa51b2795",
+          "side": "R"
+        },
+        {
+          "hash": "ac82ba10d2cb85a45853fffbf278682766f1d311b5fe61111490ac7386c92685",
+          "side": "L"
+        },
+        {
+          "hash": "7ada99bc47efb98b1c2eab7a18e4b6c4f69160ac2741fd5daba36574aac27c2c",
+          "side": "L"
+        },
+        {
+          "hash": "2afdfd2bb4aef7c0aaa54d9986d24c337aab56f2e0b914cac109fdb8ae951b6a",
+          "side": "L"
+        },
+        {
+          "hash": "bd204963f401fa0286989fc23067eaef7cebab014738cad47d3db773097d99a0",
+          "side": "L"
+        }
+      ],
+      "sha256": "0efaee98dacc1241cf26e240cca7f6d8054c79bc73a21072145a65a4d071ffd8",
+      "source_url": "https://theperthagreement.com/llms.txt",
+      "title": "Invitation figures as published"
+    },
+    {
+      "bytes": 2018,
+      "file": "items/founding-principles/founding-principles.txt",
+      "id": "founding-principles",
+      "kind": "founding-principles",
+      "merkle_path": [
+        {
+          "hash": "9c7935e65ff5c8c980a963421dbc7d2fc90684f34891d862d20406c2fe016ea3",
+          "side": "L"
+        },
+        {
+          "hash": "67690ee2e32a335d0da3874782d54d03baf96ef8cf92507f32e4437ba58b1025",
+          "side": "R"
+        },
+        {
+          "hash": "7ada99bc47efb98b1c2eab7a18e4b6c4f69160ac2741fd5daba36574aac27c2c",
+          "side": "L"
+        },
+        {
+          "hash": "2afdfd2bb4aef7c0aaa54d9986d24c337aab56f2e0b914cac109fdb8ae951b6a",
+          "side": "L"
+        },
+        {
+          "hash": "bd204963f401fa0286989fc23067eaef7cebab014738cad47d3db773097d99a0",
+          "side": "L"
+        }
+      ],
+      "sha256": "6eb753c35fe2e73a5a37c99a6a8c9f52a63bb99cfe4571cb24edf5c3ad974e04",
+      "source_url": "adopted 2 December 2026; not yet a page on the public website",
+      "title": "Founding principles (adopted)"
+    },
+    {
+      "bytes": 2687,
+      "file": "items/letters/australia-followup-2026-11-07.txt",
+      "id": "letter-australia-followup-2026-11-07",
+      "kind": "letter",
+      "merkle_path": [
+        {
+          "hash": "b67349053da285ba296293a377311fcf1b873d6157c10ad14a2b3c2aba56c36b",
+          "side": "R"
+        },
+        {
+          "hash": "67690ee2e32a335d0da3874782d54d03baf96ef8cf92507f32e4437ba58b1025",
+          "side": "R"
+        },
+        {
+          "hash": "7ada99bc47efb98b1c2eab7a18e4b6c4f69160ac2741fd5daba36574aac27c2c",
+          "side": "L"
+        },
+        {
+          "hash": "2afdfd2bb4aef7c0aaa54d9986d24c337aab56f2e0b914cac109fdb8ae951b6a",
+          "side": "L"
+        },
+        {
+          "hash": "bd204963f401fa0286989fc23067eaef7cebab014738cad47d3db773097d99a0",
+          "side": "L"
+        }
+      ],
+      "sha256": "fe192d446f483d638ef3df8dd30db80370a30532fcee4af147a14874206ecfeb",
+      "source_url": "https://theperthagreement.com/nations/au",
+      "title": "Australia follow-up invitation (public copy)"
+    },
+    {
+      "bytes": 3160,
+      "file": "items/letters/ol-armed.txt",
+      "id": "letter-standard-ol-armed",
+      "kind": "letter",
+      "merkle_path": [
+        {
+          "hash": "3274f9efabda1c32c4a5cb5db30e5b4f6111fb3d1ad45d18ddd1c500fa03e1ac",
+          "side": "L"
+        },
+        {
+          "hash": "bdc29010f3d6be4bcd437c8f159518f372a6b2e050f37872715e8e2618446f26",
+          "side": "L"
+        },
+        {
+          "hash": "203738773777323aed5d9d6396967386beff89538590c0b7a7230744c925c097",
+          "side": "R"
+        },
+        {
+          "hash": "2afdfd2bb4aef7c0aaa54d9986d24c337aab56f2e0b914cac109fdb8ae951b6a",
+          "side": "L"
+        },
+        {
+          "hash": "bd204963f401fa0286989fc23067eaef7cebab014738cad47d3db773097d99a0",
+          "side": "L"
+        }
+      ],
+      "sha256": "53ad9e310e4ee094c33e10d3cebbd47b6d7952830498e61b0b4ab7f3ca532fc7",
+      "source_url": "https://theperthagreement.com/open-letters#ol-armed",
+      "title": "Open letter: Armed forces and emergency services"
+    },
+    {
+      "bytes": 1823,
+      "file": "items/letters/ol-companies.txt",
+      "id": "letter-standard-ol-companies",
+      "kind": "letter",
+      "merkle_path": [
+        {
+          "hash": "a73c01ab140b941bd7dc7736846b2fb091b1c0b294c2ffe37dae7dc05774bbab",
+          "side": "R"
+        },
+        {
+          "hash": "bdc29010f3d6be4bcd437c8f159518f372a6b2e050f37872715e8e2618446f26",
+          "side": "L"
+        },
+        {
+          "hash": "203738773777323aed5d9d6396967386beff89538590c0b7a7230744c925c097",
+          "side": "R"
+        },
+        {
+          "hash": "2afdfd2bb4aef7c0aaa54d9986d24c337aab56f2e0b914cac109fdb8ae951b6a",
+          "side": "L"
+        },
+        {
+          "hash": "bd204963f401fa0286989fc23067eaef7cebab014738cad47d3db773097d99a0",
+          "side": "L"
+        }
+      ],
+      "sha256": "92a10ae9c08dc71cc97db6970231f987e15290242318be32528003bb7edf1988",
+      "source_url": "https://theperthagreement.com/open-letters#ol-companies",
+      "title": "Open letter: Companies"
+    },
+    {
+      "bytes": 1644,
+      "file": "items/letters/ol-faiths.txt",
+      "id": "letter-standard-ol-faiths",
+      "kind": "letter",
+      "merkle_path": [
+        {
+          "hash": "24db672b67e3f8faff009d820f300fb80984547a9b81517838d0e45139ff97aa",
+          "side": "L"
+        },
+        {
+          "hash": "7ba41eb529a82c4487e222d540300e4c77e7abfb921aa7879895d5c1aedf68e4",
+          "side": "R"
+        },
+        {
+          "hash": "203738773777323aed5d9d6396967386beff89538590c0b7a7230744c925c097",
+          "side": "R"
+        },
+        {
+          "hash": "2afdfd2bb4aef7c0aaa54d9986d24c337aab56f2e0b914cac109fdb8ae951b6a",
+          "side": "L"
+        },
+        {
+          "hash": "bd204963f401fa0286989fc23067eaef7cebab014738cad47d3db773097d99a0",
+          "side": "L"
+        }
+      ],
+      "sha256": "30f61e59cff3a83f19d63ee70a3e73ad264f6fbff5be47911ccca421fb44a77c",
+      "source_url": "https://theperthagreement.com/open-letters#ol-faiths",
+      "title": "Open letter: Faiths"
+    },
+    {
+      "bytes": 3290,
+      "file": "items/letters/ol-media.txt",
+      "id": "letter-standard-ol-media",
+      "kind": "letter",
+      "merkle_path": [
+        {
+          "hash": "ee31f99b678c3f67679d2739cdfa2491bc3f908fe440adbd001320b6459944cb",
+          "side": "R"
+        },
+        {
+          "hash": "7ba41eb529a82c4487e222d540300e4c77e7abfb921aa7879895d5c1aedf68e4",
+          "side": "R"
+        },
+        {
+          "hash": "203738773777323aed5d9d6396967386beff89538590c0b7a7230744c925c097",
+          "side": "R"
+        },
+        {
+          "hash": "2afdfd2bb4aef7c0aaa54d9986d24c337aab56f2e0b914cac109fdb8ae951b6a",
+          "side": "L"
+        },
+        {
+          "hash": "bd204963f401fa0286989fc23067eaef7cebab014738cad47d3db773097d99a0",
+          "side": "L"
+        }
+      ],
+      "sha256": "543ef50f670398977c197364e3c368cf47f9bba8bac6b3ed9f5307938dd51e4d",
+      "source_url": "https://theperthagreement.com/open-letters#ol-media",
+      "title": "Open letter: Media"
+    },
+    {
+      "bytes": 1970,
+      "file": "items/letters/ol-nations.txt",
+      "id": "letter-standard-ol-nations",
+      "kind": "letter",
+      "merkle_path": [
+        {
+          "hash": "df254dbdbdee2e7a3b9b94ab39ed67fc2c4cc1ff3c8d30a0c48ea2ed25a3d76d",
+          "side": "L"
+        },
+        {
+          "hash": "394b6a0267f410cd6e81ceb77db39c22168b1ee5ccf00b539af2633fafe101b5",
+          "side": "L"
+        },
+        {
+          "hash": "b07681ce24b168c42df3b11912ed43c75cddccbe9a7a5c78af09d123a984a817",
+          "side": "L"
+        },
+        {
+          "hash": "ec69da39f7db1b9d538e6b7987dca2b22461923aeb6aebb228d1e4b0ae2cb00e",
+          "side": "R"
+        },
+        {
+          "hash": "bd204963f401fa0286989fc23067eaef7cebab014738cad47d3db773097d99a0",
+          "side": "L"
+        }
+      ],
+      "sha256": "30a1ce52dfcd25639b1a045a717c9856af302ae834165fb75734001846e5ccd3",
+      "source_url": "https://theperthagreement.com/open-letters#ol-nations",
+      "title": "Open letter: Nations"
+    },
+    {
+      "bytes": 2963,
+      "file": "items/letters/ol-universities.txt",
+      "id": "letter-standard-ol-universities",
+      "kind": "letter",
+      "merkle_path": [
+        {
+          "hash": "6dc7d7dad9f030616b78afd4ea359f5c8531f64e7255f73f03ab5bca4dbbcf00",
+          "side": "R"
+        },
+        {
+          "hash": "394b6a0267f410cd6e81ceb77db39c22168b1ee5ccf00b539af2633fafe101b5",
+          "side": "L"
+        },
+        {
+          "hash": "b07681ce24b168c42df3b11912ed43c75cddccbe9a7a5c78af09d123a984a817",
+          "side": "L"
+        },
+        {
+          "hash": "ec69da39f7db1b9d538e6b7987dca2b22461923aeb6aebb228d1e4b0ae2cb00e",
+          "side": "R"
+        },
+        {
+          "hash": "bd204963f401fa0286989fc23067eaef7cebab014738cad47d3db773097d99a0",
+          "side": "L"
+        }
+      ],
+      "sha256": "3fcebedaab6207c33c5dc85ac0bafa1459637c0fb264c47718ad40cbfd95e1b3",
+      "source_url": "https://theperthagreement.com/open-letters#ol-universities",
+      "title": "Open letter: Universities"
+    },
+    {
+      "bytes": 2264,
+      "file": "items/practice/open-record-ideas.json",
+      "id": "practice-open-record-ideas",
+      "kind": "practice",
+      "merkle_path": [
+        {
+          "hash": "f40498907e6edc700a259c1a4c68529c489f11408ef4d88e009985b980e86c70",
+          "side": "L"
+        },
+        {
+          "hash": "dd799bba71f14266f3ad15d7150b3686efc879f45cd30a255ca48cc30ceb439a",
+          "side": "R"
+        },
+        {
+          "hash": "b07681ce24b168c42df3b11912ed43c75cddccbe9a7a5c78af09d123a984a817",
+          "side": "L"
+        },
+        {
+          "hash": "ec69da39f7db1b9d538e6b7987dca2b22461923aeb6aebb228d1e4b0ae2cb00e",
+          "side": "R"
+        },
+        {
+          "hash": "bd204963f401fa0286989fc23067eaef7cebab014738cad47d3db773097d99a0",
+          "side": "L"
+        }
+      ],
+      "sha256": "909a92539990ba7839478c15207986005c7e64ea578bfa2d8a61ae114e9829f1",
+      "source_url": "https://circle.theperthagreement.com/api/ideas.json",
+      "title": "Shared ideas on the open record"
+    },
+    {
+      "bytes": 2537,
+      "file": "items/practice/top5.json",
+      "id": "practice-top5",
+      "kind": "practice",
+      "merkle_path": [
+        {
+          "hash": "cf7e2e01ff4e970d17b841aef3c5f45081501ba2d2f6d78cbe9a61a13d6de42c",
+          "side": "R"
+        },
+        {
+          "hash": "dd799bba71f14266f3ad15d7150b3686efc879f45cd30a255ca48cc30ceb439a",
+          "side": "R"
+        },
+        {
+          "hash": "b07681ce24b168c42df3b11912ed43c75cddccbe9a7a5c78af09d123a984a817",
+          "side": "L"
+        },
+        {
+          "hash": "ec69da39f7db1b9d538e6b7987dca2b22461923aeb6aebb228d1e4b0ae2cb00e",
+          "side": "R"
+        },
+        {
+          "hash": "bd204963f401fa0286989fc23067eaef7cebab014738cad47d3db773097d99a0",
+          "side": "L"
+        }
+      ],
+      "sha256": "5369a522b09fc15a8ea21c11f48c424fcfacc5cfee24cedd330d2105dc2130bf",
+      "source_url": "https://circle.theperthagreement.com/api/practice-top5.json",
+      "title": "Practice Top 5 as published"
+    },
+    {
+      "bytes": 272,
+      "file": "items/replies/public-replies.json",
+      "id": "public-replies",
+      "kind": "public-replies",
+      "merkle_path": [
+        {
+          "hash": "7fc90459ede5990af4c481e84f4c81752767ea7b801ae56369b3a8b92db3b7fa",
+          "side": "L"
+        },
+        {
+          "hash": "24b5925d6467aa556dda090d111637351d22ffe14b09a3053357299173db2f70",
+          "side": "L"
+        },
+        {
+          "hash": "934b4f4f5099ff5af091c7ad98bfaf70bd75a77d4259f923c916d146055f2e57",
+          "side": "R"
+        },
+        {
+          "hash": "ec69da39f7db1b9d538e6b7987dca2b22461923aeb6aebb228d1e4b0ae2cb00e",
+          "side": "R"
+        },
+        {
+          "hash": "bd204963f401fa0286989fc23067eaef7cebab014738cad47d3db773097d99a0",
+          "side": "L"
+        }
+      ],
+      "sha256": "bf8a9a5cedcaa39e5179da49ce513c1c6f121e5c91ca03e8a25fa1a594470591",
+      "source_url": "https://theperthagreement.com/nations",
+      "title": "Official statements already published on nation pages"
+    },
+    {
+      "bytes": 19618,
+      "file": "items/rules/how-decisions-are-made.txt",
+      "id": "rules-how-decisions-are-made",
+      "kind": "rules",
+      "merkle_path": [
+        {
+          "hash": "0d1755b20b2cc4a57aa107d9e05ed31c55db5875a2a763e8bbf67f888903acc8",
+          "side": "R"
+        },
+        {
+          "hash": "24b5925d6467aa556dda090d111637351d22ffe14b09a3053357299173db2f70",
+          "side": "L"
+        },
+        {
+          "hash": "934b4f4f5099ff5af091c7ad98bfaf70bd75a77d4259f923c916d146055f2e57",
+          "side": "R"
+        },
+        {
+          "hash": "ec69da39f7db1b9d538e6b7987dca2b22461923aeb6aebb228d1e4b0ae2cb00e",
+          "side": "R"
+        },
+        {
+          "hash": "bd204963f401fa0286989fc23067eaef7cebab014738cad47d3db773097d99a0",
+          "side": "L"
+        }
+      ],
+      "sha256": "7f9d99b54fc3e2a238d73920c593f1b8008daaa52eb58c24ea140db847e28324",
+      "source_url": "https://theperthagreement.com/how-decisions-are-made",
+      "title": "How decisions are made"
+    },
+    {
+      "bytes": 6910,
+      "file": "items/rules/openness-principles.txt",
+      "id": "rules-openness-principles",
+      "kind": "rules",
+      "merkle_path": [
+        {
+          "hash": "631640e9c3e96173ae3366de2dfff930a13728d7dccf3a4a234706aa8673583a",
+          "side": "L"
+        },
+        {
+          "hash": "0e211589d26db53084672e370ca97a933ddc271120291f80b83d65af7e92f3a2",
+          "side": "R"
+        },
+        {
+          "hash": "934b4f4f5099ff5af091c7ad98bfaf70bd75a77d4259f923c916d146055f2e57",
+          "side": "R"
+        },
+        {
+          "hash": "ec69da39f7db1b9d538e6b7987dca2b22461923aeb6aebb228d1e4b0ae2cb00e",
+          "side": "R"
+        },
+        {
+          "hash": "bd204963f401fa0286989fc23067eaef7cebab014738cad47d3db773097d99a0",
+          "side": "L"
+        }
+      ],
+      "sha256": "07bdb9e48aa37ea6621b0b4e1f9ed3da4b6fcc4c4c7b43ebd9dca2c779a1397e",
+      "source_url": "https://theperthagreement.com/openness",
+      "title": "Seven openness principles"
+    },
+    {
+      "bytes": 2570,
+      "file": "items/rules/publishing-rules.txt",
+      "id": "rules-publishing-rules",
+      "kind": "rules",
+      "merkle_path": [
+        {
+          "hash": "8931a0d1c4cde1a8501685ba547f9905f59fddce42c692cdd4571f3ba3a6d26c",
+          "side": "R"
+        },
+        {
+          "hash": "0e211589d26db53084672e370ca97a933ddc271120291f80b83d65af7e92f3a2",
+          "side": "R"
+        },
+        {
+          "hash": "934b4f4f5099ff5af091c7ad98bfaf70bd75a77d4259f923c916d146055f2e57",
+          "side": "R"
+        },
+        {
+          "hash": "ec69da39f7db1b9d538e6b7987dca2b22461923aeb6aebb228d1e4b0ae2cb00e",
+          "side": "R"
+        },
+        {
+          "hash": "bd204963f401fa0286989fc23067eaef7cebab014738cad47d3db773097d99a0",
+          "side": "L"
+        }
+      ],
+      "sha256": "9fef7cba0dd6afcf32df6fd7a469072e29631c1c23ec4384aee23c3ec85650c6",
+      "source_url": "https://circle.theperthagreement.com/publishing-rules",
+      "title": "Publishing rules for shared ideas"
+    },
+    {
+      "bytes": 4232,
+      "file": "items/rules/thought-bubbles.txt",
+      "id": "rules-thought-bubbles",
+      "kind": "rules",
+      "merkle_path": [
+        {
+          "hash": "634ec85449a1bd763ceb39b05e9f4fbdcda1429be59f7a580d3319b34b58f776",
+          "side": "L"
+        },
+        {
+          "hash": "2ee209bf8a2765b6e6d620bce34269c9ba6c071198ed68f758a5224c3caffbcc",
+          "side": "L"
+        },
+        {
+          "hash": "bd7028566d55c0c8cb159e4098e0cca7e73f9a06ff2374322d7b92dc17d42d23",
+          "side": "L"
+        },
+        {
+          "hash": "2d6949733354f6ecee6b4b403f5eace63a8971dc610b6a8832b2b4ce4e2f3043",
+          "side": "L"
+        },
+        {
+          "hash": "a6f27d84416aeafa83bdc9b48f9d67888e04c50a1e62b5e7c84a835b5fae13c0",
+          "side": "R"
+        }
+      ],
+      "sha256": "3c17edfa40c9f6c969f99d74dc5fbf22c8307ea4b6157969e608795e30d8895b",
+      "source_url": "https://circle.theperthagreement.com/circles/hopes",
+      "title": "How the 33 weeks work (Thought Bubbles)"
+    }
+  ],
+  "label": "weekly",
+  "ots_proof": "merkle-root.sha256.ots",
+  "privacy": {
+    "rule": "Only content already public is included. Emails, private names, private conversations, individual votes, secrets and IP addresses are not.",
+    "scan": "scan-report.json"
+  },
+  "root": "d6fd6c10bf9fa40495345f7d7f4e84e75a74b7caefcbf0eda08409030e8822e9",
+  "root_file": "merkle-root.sha256",
+  "schema": "tpa-public-record/1.0",
+  "snapshot": "2026-12-07",
+  "timezone": "Australia/Perth"
+}

@@ -1,0 +1,38 @@
+{
+  "as_of_snapshot": "2026-12-07",
+  "figures": [
+    {
+      "as_of": "6 December 2026",
+      "text": "1,555 invitations sent in all"
+    },
+    {
+      "as_of": "6 December 2026",
+      "text": "188 nations, 9 replied"
+    },
+    {
+      "as_of": "6 December 2026) from our earlier invitation rounds. The Founding Guardians letter of 5 December 2026 went to 224 universities in 152 countries (checked figures: https://theperthagreement.com/guardians#numbers",
+      "text": "229 universities in 155 countries, 5 replied"
+    },
+    {
+      "as_of": "6 December 2026",
+      "text": "103 faith and belief bodies, 4 replied"
+    },
+    {
+      "as_of": "6 December 2026",
+      "text": "84 food and hunger organisations, 1 replied"
+    },
+    {
+      "as_of": "6 December 2026",
+      "text": "272 media organisations invited, 247 delivered, 2 still being delivered, 3 replied"
+    },
+    {
+      "as_of": "6 December 2026",
+      "text": "51 health and children's organisations, 1 replied"
+    },
+    {
+      "as_of": "6 December 2026",
+      "text": "104 armed forces and emergency services invited, 1 replied"
+    }
+  ],
+  "source": "https://theperthagreement.com/llms.txt"
+}

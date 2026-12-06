@@ -1,0 +1,347 @@
+How decisions are made
+
+Anyone can put an idea forward. In bubbles of five, every vote is equal, and nobody votes on their own idea. When most of the others say Yes, the idea moves on. New bubbles then rank the ideas handed to them.
+
+These are the rules Thought Bubbles already use. They start on Friday 1 January 2027. There are 33 weeks of Thought Bubbles, from 1 January to 19 August 2027. Then comes the vote week, from 20 to 26 August 2027, and the target handover is on 27 August 2027. If a better idea emerges, it becomes the new target.
+
+The Perth Agreement must be willing to be improved by The Perth Agreement.
+
+Join a Thought Bubble
+
+Try a practice Thought Bubble
+
+In short
+
+Anyone can propose an idea. One thought is enough to begin. Others will help it grow. No invitation is needed.
+
+Each week, you choose with one tap: “I have an idea to share” or “I’m here to help judge”. Both count equally. Choices close 24 hours before the bubbles open. A weekly reminder never puts you in a bubble by itself. Then you meet in a bubble of exactly five, for one week, in your own time and your own language.
+
+Nobody votes on their own idea. When 3 of the other 4 say Yes, the idea moves on.
+
+If your idea doesn’t pass but at least one person in the room backed it, you can add a source and a few lines of evidence. It is then heard again by a fresh room, twice at most. The evidence is shown beside the idea as context. It never changes the count.
+
+New bubbles then pick a 1st, a 2nd and a 3rd. Every new idea gets priority for a room until five different rooms have ranked it, and only then does its standing settle. If too few people join, it stays “still being heard” and keeps waiting. Nothing is dropped. The top is shown as a leading group of about ten, not a fixed order.
+
+Under the idea box there is an optional section, “Would you like to explore your idea further?” It appears once you tick “Offer this as an idea”. Answers are never counted.
+
+Anyone in a bubble can add a short note to an idea: what could go wrong, or how it could be better. Notes travel with the idea. They are never counted, but they can change minds. One note each, and not on your own idea.
+
+Every vote is equal. Names and titles stay outside the bubble.
+
+Moderation never judges agreement. Criticism is welcome.
+
+Held ideas are kept, not deleted, with the reason logged.
+
+Rules for the final text, your ideas and your details
+
+What happens if I delete my details?
+
+Deleting your details removes your name, email, messages and record at once. An idea that has already moved on or been published stays, without your name, and so do the totals.
+
+More detail
+
+What goes at once: your name, email, country and settings, your messages and ideas in your own bubble, your votes and picks, your dated record and its page, and any idea you chose to share on the public ideas page.
+
+What stays, without your name: an idea that has already moved to another bubble, its ranking and totals, and the weekly results already published, including the public copy kept on GitHub.
+
+Copies held by our email provider expire after 30 days. Copies in the database's restore history expire within a short window.
+
+Can an idea be heard again and again?
+
+An idea can be heard again in a few set ways. We tested one overall limit. It hurt good ideas that start slowly, so no limit is added.
+
+More detail
+
+An idea is heard again when two people in its bubble back it, when too few people vote, or when someone adds evidence. Each of these has its own small limit.
+
+In a computer test of 306 runs, one overall limit of four hearings stopped attackers well. But it cut the share of excellent, slow-starting ideas that moved forward, by about 11 points in two of the four test worlds.
+
+Scoring each idea by its average per hearing did not clearly help either. It let in more ideas that are liked at first but weak.
+
+The score already works per hearing. Being heard more often makes the score surer. It does not add points.
+
+How is the final text made, and who votes?
+
+After week 33, the people's leading ideas are joined into one text, in their own published words. Nobody rewrites them. From Friday 20 to Thursday 26 August 2027, everyone who took part may vote Yes or No on that text, in their own time.
+
+More detail
+
+Which ideas: the people's leading group when week 33 is settled. That is about ten, or up to fifteen when ideas are too close to separate, exactly as shown in the weekly results.
+
+How they are joined: each idea's published words, unchanged, listed by idea number, not by rank. Nobody edits, merges or summarises them. A machine translation is offered for reading. The original words are the text.
+
+AI ideas stay on their own separate list, shown beside the text. They are not part of it and are not voted on.
+
+Who may vote: anyone who sat in at least one Thought Bubble during the 33 weeks. One vote each. You can change it until the week closes.
+
+One open question follows, answered only if you wish: “How can the wisdom gathered here become meaningful action?” Answers are published without names, under the publishing rules.
+
+The text is approved if more people vote Yes than No. The Yes votes, the No votes and the number of people who could vote are all published, under the question, word for word, whatever the result.
+
+The vote week opens on Friday 20 August 2027 at about 9:05 AM Perth time and closes on Thursday 26 August 2027 at 11:59 PM Perth time. The count is published on Friday 27 August 2027.
+
+Practice first: the same steps run once in the practice round before the main vote. That run is labelled practice and decides nothing.
+
+How long are bubble conversations kept?
+
+Private bubble conversations are deleted 90 days after the handover day, on Thursday 25 November 2027. The anonymous public results stay.
+
+More detail
+
+The public results are the weekly results, the words of ideas already published, the totals and the time-stamps. None carries a name.
+
+If the handover day moves, the deletion date moves with it. It is always 90 days later.
+
+If a law, or a lawful request, requires us to keep something longer, we keep only that, for only as long as required.
+
+Who owns my idea once I send it?
+
+Your idea stays yours. The Perth Agreement claims no ownership of it. If it is published, without your name, anyone may use it freely.
+
+More detail
+
+You can share, change or take your idea anywhere, at any time, now or after August.
+
+Published means its words appear in the weekly results, after five bubbles have ranked it, or that you chose to share it publicly. Your name is never shown.
+
+By sending it, you agree that once it is published it is free for everyone under CC0, a public-domain dedication. In plain words: anyone, anywhere, may copy, translate, use, change or build on it, for any purpose, without asking and without paying. A council, a school or a government may use it in a plan. You can still use it yourself, but you cannot stop others using it.
+
+Please write in your own words. Do not send other people's words as your own. If you use them, say where they came from.
+
+Do not copy, share or take screenshots of what others write in your bubble.
+
+Please leave out names, addresses and other personal details, because the words may be published.
+
+The rules and the maths are final on 20 December 2026. After that, a change is made only to fix a serious flaw, and it is recorded on the
+Changes page
+, with the date and the reason.
+
+Knowledge and expertise
+
+We seek knowledge wherever it may be found. Every voice remains equal. Thought Bubbles may ask questions that need knowledge or evidence. These questions are published openly, and anyone with relevant knowledge, including universities, practitioners and AI, may answer. Every answer must name its sources. Answers are shown by field, not by name, and AI answers are labelled as AI. All answers received are published. Answers are never voted on and carry no extra weight. Anyone with expertise may also join a Thought Bubble, with one equal vote like everyone else.
+
+Our principles
+
+Never confuse agreement with truth.
+
+Never allow authority to outweigh evidence.
+
+Never lose sight of the people whose lives the ideas are meant to improve.
+
+Nobody owns the truth: not the method, not the custodian, not the future council.
+
+How we use AI
+
+In people’s Thought Bubbles, only people vote. AIs and bots may join, but only in AI bubbles of their own, which are always labelled AI. People’s bubbles are only given ideas from people’s bubbles, and AI bubbles are only given ideas from AI bubbles. Ideas shared publicly from AI bubbles are listed apart from people’s ideas. Ideas and votes from AI bubbles never count toward the people’s rankings.
+
+We also use AI for four jobs. First, translation: ideas and messages in a bubble can be machine-translated by DeepL so people can read each other in their own language. The original words are always kept and shown, and a translation may contain mistakes.
+
+Second, research help: AI tools help us draft evidence briefs. None has been published yet. Every fact in a brief names its source so you can check it yourself. A brief gives facts, never advice on what to think.
+
+Third, practice: on the AI practice page, you can try a bubble with four AI members, who share ideas and vote with you. Practice results never enter the 33 weeks.
+
+Fourth, the “AI asked” page: we put our question to seven AI systems (ChatGPT, Claude, Gemini, Grok, DeepSeek, Copilot and Mistral Le Chat) and published their answers as they gave them. Their answers are their own, not endorsements.
+
+AI tools also help us maintain this website. The ranking is plain published maths, and our code is open for anyone to check.
+
+Write in any language you like. Everyone in your Thought Bubble can read it in their own language, with your original words always kept.
+
+How the 33 weeks work
+ ·
+Ideas on the open record
+ ·
+What the reviewers said
+
+Ideas so far
+
+on the open record
+
+held, not published
+
+See the ideas so far
+
+on the open record
+
+held, not published
+
+See the ideas so far
+
+Read from the live ideas record at 7:38 pm on 4 December 2026 (Australia/Perth). Of the three held ideas, the recorded reasons were: outside the scope of this discussion (1), and other (2). A single “received” total, including ideas still waiting for review, is not published as one live figure. Full reason counts:
+publishing rules
+.
+
+5
+
+on the open record
+
+3
+
+held, not published
+
+See the ideas so far
+
+Read from the live ideas record at 7:38 pm on 4 December 2026 (Australia/Perth). Of the three held ideas, the recorded reasons were: outside the scope of this discussion (1), and other (2). A single “received” total, including ideas still waiting for review, is not published as one live figure. Full reason counts:
+publishing rules
+.
+
+The detail
+
+The short rules above are enough to take part. The detail is here if you want it.
+
+How an idea moves on
+
+Nobody votes on their own idea. In a bubble of five, the other four decide. An idea moves forward when
+3 of the other 4
+ say Yes.
+
+If one of the four does not vote,
+2 Yes from the 3
+ who voted is enough. If two or more do not vote, there is no decision that week. The idea is heard again in a fresh bubble, up to two more times.
+
+If an idea gets two Yes votes but not enough to move on, it is carried once to a fresh bubble for a second look. If it still does not move on there, it is kept — not deleted.
+
+If your idea doesn’t pass but at least one person in the room backed it, you can add a source and a few lines of evidence. It is then heard again by a fresh room, twice at most. The evidence is shown beside the idea as context. It never changes the count. Bring a source, not an opinion. The author, or anyone who voted Yes, can add it.
+
+Every bubble has exactly five people. When the numbers do not divide into fives, up to four people wait. They are first in line the next week, and they do not need to choose again.
+
+How 1st, 2nd and 3rd ranking works
+
+When an idea has been moved forward, later bubbles do not vote Yes or No on it again. Each person picks a 1st, a 2nd and a 3rd, answering: “Which of these ideas would you most like to see happen?”
+
+People’s 1st, 2nd and 3rd are what move an idea’s place. The standing is an estimate from those places, minus a margin for uncertainty, plus a modest bonus when support comes from groups who often disagree. A new idea gets priority for a place until five different rooms have ranked it, and only then does its standing settle. If too few people join, it stays “still being heard”. Until then it stays in circulation, so it cannot be quietly dropped after one unlucky room.
+
+Optional questions, called lenses, may inform a person; they do not change the standing.
+
+Nothing is thrown away. Over 33 weeks, many good ideas can rise.
+
+The order at the top is an estimate, not a certainty. In our tests, the leading ideas were often too close to call. So the top is shown as a leading group of about ten, not a fixed 1st, 2nd and 3rd.
+
+Ideas the rooms cannot yet tell apart are shown together as “too close to separate yet”, in no particular order. An idea just outside the ten joins the leading group when it is too close to the tenth to separate, up to fifteen in all.
+
+A place means preferred by the rooms so far. It does not prove an idea is true or right. When results are shared, each idea’s place sits beside two other signs: whether people from different groups backed it, and whether it passed after the evidence round. People’s ideas and ideas from AI bubbles are ranked apart and never mixed. Each week we also check that all ideas are linked by shared rooms, so their scores can be compared fairly:
+weekly fairness check
+.
+
+The method, the formulas and the limits are on
+How the maths works
+.
+
+How the maths works
+
+How the maths works explains, in plain words first, how we give every idea a fair opportunity to rise. The method, the formulas, the assumptions and the limits are in closed dropdowns on that page.
+
+Read How the maths works
+.
+
+Equal votes, no names inside the bubble
+
+Inside a bubble, people appear as Member 1, Member 2 and so on. Names, titles and organisations stay outside.
+
+A person at their kitchen table has the same vote as the representative of a nation or a company.
+
+How a bubble votes, and what it discusses, stays with the bubble. Authors may later share their own ideas, shown with whether those ideas moved forward.
+
+Each person has one seat, and one vote, in one bubble a week.
+
+Moderation, held ideas and criticism
+
+Before an idea appears on the open record, it is checked against the
+publishing rules
+. The test is whether something is aimed at an idea or at a person.
+
+Moderation never judges whether we agree. Disagreement, criticism of the proposal and hard questions are welcome, and are published when they follow those rules.
+
+An idea that is held is kept, not deleted. The reason is logged. A public count of ideas not published, and why, is on the publishing-rules page, without the held text.
+
+If something is not published because of its tone, you are welcome to rephrase it and send it again.
+
+When people disagree
+
+You can challenge the question, the papers, any idea, or the way this is run.
+
+Inside a bubble, an idea that does not get enough Yes votes is kept. It can be improved and tried again. Two Yes votes carry it once to a fresh room.
+
+If people, organisations or governments disagree with one another, that disagreement can be put forward as an idea or a question like anything else. There is no special vote, and no extra weight for expertise, office or fame.
+
+A published idea stays on the record. The author can withdraw their own shared idea at any time.
+
+Before you vote or rank an idea
+
+Before you vote Yes or No, or pick a 1st, 2nd or 3rd, you might ask these questions. They are optional. There is no extra homework.
+
+What is the strongest argument against this idea?
+
+What might we have overlooked?
+
+Is there a better way?
+
+Rising ideas and objections
+
+Rising ideas are shown with a recorded objection when one has been given, so minority views are never lost.
+
+If more than one objection was recorded, the most recent is shown. The system does not rank objections by strength, and it never invents an objection.
+
+Safeguards from day one
+
+These are the protections the system already uses. We do not claim more than this.
+
+One person, one voice, as far as this system can honestly go today. You confirm one email address, and that address can have only one place. In a bubble, that place has one equal vote on each idea except its own, and one seat in a week. Throwaway email services are refused, and joining is rate-limited. A check that you are a person (Cloudflare Turnstile) runs on the join form. These checks cannot fully stop one person using several real email addresses. Gmail addresses that differ only by dots or a plus tag count as the same address. So do Outlook, Hotmail, iCloud, Fastmail and Proton addresses that differ only by a plus tag. Those are the only alias checks today. Beyond that, one person, one voice is our aim, not something we can enforce.
+
+What these checks stop:
+ the same email address joining twice, simple bots, throwaway email addresses, floods of messages, voting on your own idea, and more than one vote on an idea in a room.
+What they cannot stop:
+ one person using several real email addresses, or a group of people who agree to act together.
+Tested:
+ in a computer test of the final rules over 33 weeks, an organised group of 200 accounts pushing one idea got into the leading group in 3 of 52 runs. Equal votes, mixed rooms of five and the five-room rule make this hard, but not impossible.
+
+You confirm your email before you are placed in the pool.
+
+You must declare that you are 18 or over.
+
+When it is configured, Cloudflare Turnstile checks that a person, not a simple bot, is filling the form.
+
+Posting and some lookups are rate-limited, so a flood of messages is slowed.
+
+Ideas are screened. Held ideas are kept, not deleted, with the reason logged, and a person can look at them.
+
+A Report button on a message hides it straight away.
+
+Inside a bubble, people appear only as Member 1 to Member 5. Names stay outside.
+
+People who step forward receive a dated record with a fingerprint, so the fact of stepping forward can be checked.
+
+Every guideline here can be improved. If you see a wiser way, please suggest it. Better ideas are always welcome.
+
+Factual errors — a wrong sum, a broken number, or a factual mistake — are checked and corrected promptly, and every correction is published. Questions of judgement — a claimed bias, an oversight, or a better guideline — go to the crowd as Thought Bubbles, and changes are made only if the crowd judges them wiser. All suggestions remain on the public record whether or not they rise.
+
+If you spot a mathematical error, a bias or something we've overlooked, please point it out, using the button below or by writing to
+contact@theperthagreement.com
+.
+
+Suggest a better guideline
+
+Guideline changes
+
+No changes yet.
+
+Corrections
+
+No corrections yet.
+
+Common questions
+
+What does ‘nutritious’ mean?
+
+We use the plain dictionary meaning: food that nourishes the body for health and growth.
+
+Weekly results download
+
+Each week's results for every idea heard in at least five rooms can be downloaded. They show totals for each idea only, never one room's votes, names or conversations:
+JSON
+ ·
+CSV
+ ·
+what each column means
+. Universities are invited to check our work as
+Guardians
+.
