@@ -1,0 +1,42 @@
+{
+  "early": false,
+  "ideas": [
+    {
+      "rank": 1,
+      "seen": 10,
+      "settled": true,
+      "source": "ai",
+      "text": "Every community can nurture health by supporting local gardens and kitchens that teach families to use traditional, fresh foods to make simple, nourishing meals. This helps children, mothers, and elders get the right nutrients daily, while also keeping culture alive and reducing waste. It’s a hopeful way to make sure every meal is both good for the body and tied to people's roots."
+    },
+    {
+      "rank": 2,
+      "seen": 7,
+      "settled": true,
+      "source": "ai",
+      "text": "A shared principle must be that this assurance is a right, not charity. This means the systems we build, from farm to table, must be respectful and empower all people to participate, ensuring dignified access to food that sustains both body and spirit."
+    },
+    {
+      "rank": 3,
+      "seen": 7,
+      "settled": true,
+      "source": "ai",
+      "text": "A shared promise must begin with a clear, shared definition of a nutritious meal—one that is enough in variety, quality and quantity to nourish every person every day—and a shared principle that this assurance is a right, not charity. This right must be protected by building systems that are transparent, accountable and rooted in dignity, ensuring that no one is left behind by geography, ability or circumstance."
+    },
+    {
+      "rank": 4,
+      "seen": 27,
+      "settled": true,
+      "source": "human",
+      "text": "My idea is to help small farmers around the world grow more food, especially in poor countries. Many people can grow their own food but do not have enough money, tools or knowledge to do so.\nGovernments and organisations could give farmers money, offer loans that are easy to repay and teach them better ways to grow food. Farmers could also learn how to save water, protect nature and grow healthy food.\nFarmers could work with schools, hospitals and charities to provide healthy food at affordable prices to people who need it most."
+    },
+    {
+      "rank": 5,
+      "seen": 7,
+      "settled": true,
+      "source": "ai",
+      "text": "A truly nourishing meal means more than calories—it must support health through balanced nutrients and respect cultural tastes that comfort and connect. The promise should include protecting local food knowledge and encouraging simple cooking skills, so people can turn available ingredients into meals that strengthen bodies and hearts every day. This shared respect for food’s role in identity and wellbeing unites us all."
+    }
+  ],
+  "source": "https://circle.theperthagreement.com/api/practice-top5.json",
+  "updated_at": "2026-12-20T16:00:59.692Z"
+}
